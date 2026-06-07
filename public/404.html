@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Good Old HTML</title>
+    <script>
+      // Redirect to root, preserving the hash so HashRouter can handle it
+      // This handles GitHub Pages / static hosts that serve 404.html on unknown paths
+      var path = window.location.pathname;
+      var hash = window.location.hash || '';
+      // If the path is not just /, redirect to / (HashRouter handles everything via #)
+      sessionStorage.setItem('redirect_path', path);
+      window.location.replace('/' + hash);
+    </script>
+  </head>
+  <body></body>
+</html>
